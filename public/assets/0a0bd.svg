@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="610" height="104.4" viewBox="0 0 610 104.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Trend area" d="M0 69.6L122 52.2L244 40.6L366 29L488 17.4L610 0V104.4H0V69.6Z" fill="url(#paint0_linear_0_9)"/>
+<defs>
+<linearGradient id="paint0_linear_0_9" x1="0" y1="0" x2="0" y2="104.4" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2862E9" stop-opacity="0.121569"/>
+<stop offset="1" stop-color="#2862E9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

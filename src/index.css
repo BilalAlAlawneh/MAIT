@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter:Regular";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Inter:Medium";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Inter:Semi Bold";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Inter:Bold";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    font-family: "Inter:Regular", Inter, ui-sans-serif, system-ui, sans-serif;
+    color: #18273f;
+  }
+  button,
+  a,
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid rgba(40, 98, 233, 0.35);
+    outline-offset: 2px;
+  }
+}
+
+.chart {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  border-bottom: 1px solid #dfe6ef;
+  background: repeating-linear-gradient(to bottom, transparent 0, transparent 62px, #e7edf4 63px);
+}
+.chart::after {
+  content: "";
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  top: 55%;
+  height: 2px;
+  background: #2862e9;
+  transform: rotate(-7deg);
+  transform-origin: left center;
+}
+.chart span {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border: 2px solid #2862e9;
+  border-radius: 999px;
+  background: white;
+  color: #2862e9;
+  font-size: 9px;
+  font-weight: 600;
+}
